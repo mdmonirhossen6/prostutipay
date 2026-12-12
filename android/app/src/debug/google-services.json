@@ -1,0 +1,30 @@
+{
+  "_comment": "DEBUG-ONLY DUMMY google-services.json for local Firebase Emulator Suite (project demo-prostuti). Do NOT use in release builds.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "demo-prostuti",
+    "storage_bucket": "demo-prostuti.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.prostuti.bd.payverify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDemoEmulatorOnlyKeyNotForProduction000"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
